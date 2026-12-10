@@ -10,3 +10,6 @@ Integrantes: Carlos Jair Garcia Palma y Anthony Tubay.
 1. Entrar a la carpeta del proyecto.
 2. Ejecutar npm install
 3. Ejecutar node server.js
+
+## Estado
+Repositorio verificado y listo para revision.
