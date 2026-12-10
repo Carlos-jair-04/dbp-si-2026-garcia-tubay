@@ -13,3 +13,6 @@ Integrantes: Carlos Jair Garcia Palma y Anthony Tubay.
 
 ## Estado
 Repositorio verificado y listo para revision.
+
+## Estado
+Repositorio verificado.
